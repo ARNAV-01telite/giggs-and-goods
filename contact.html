@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" class="html">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Giggs & Goods - Contact Us</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="assets/logo.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <nav class="navbar sticky" id="navbar">
+    <div class="logo-group">
+      <img src="assets/logo.png" alt="Giggs & Goods Logo" class="logo" />
+      <a href="index.html" class="logo-link">
+        <span class="brand-name">Giggs & Goods</span>
+      </a>
+    </div>
+
+    <div id="nav-links" class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html" class="active">Contact Us</a>
+            <button id="toggle-dark" aria-label="Toggle dark mode" title="Toggle dark mode">
+        🌙 <span id="dark-mode-text">Dark Mode</span>
+      </button>
+      
+        <span class="cart" aria-label="Shopping cart">🛒</span>
+      
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" title="Toggle menu">☰</button>
+  </nav>
+
+      <!---DON'T CHANGE ANYTHING ABOVE THIS-->
+
+  <!---THE ACTUAL THING-->
+
+  <main class="contact-content" role="main">
+    <div class="contact-faq-wrapper">
+      <div class="contact-container">
+        <h1>Contact Us</h1>
+
+        <div class="contact-info-box">
+          <div class="info-row">
+            <label for="static-email">Email:</label>
+            <input
+              type="text"
+              id="static-email"
+              value="support@giggsandgoods.com"
+              readonly
+              class="info-input"
+            />
+          </div>
+
+          <div class="info-row">
+            <label for="static-phone">Phone:</label>
+            <input
+              type="text"
+              id="static-phone"
+              value="800-GIGGS"
+              readonly
+              class="info-input"
+            />
+          </div>
+        </div>
+
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required aria-required="true" />
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="Your email address" required aria-required="true" />
+
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="5" placeholder="Your message" required aria-required="true"></textarea>
+
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+      <div class="faq-container">
+        <h1>FAQs</h1>
+        <div class="faq-item">
+          <button class="faq-question">What are your store hours?<span class="icon">+</span></button>
+          <div class="faq-answer">
+            <p>We are open from 9 AM to 10 PM, 7 days a week.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Do you offer home delivery?<span class="icon">+</span></button>
+          <div class="faq-answer">
+            <p>Yes! We offer delivery within Dubai.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">Where are you located?<span class="icon">+</span></button>
+          <div class="faq-answer">
+            <p>We are located in 123 Market Street, Dubai, UAE.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">How can I contact customer service? <span class="icon">+</span></button>
+          <div class="faq-answer">
+            <p>You can reach us via the contact form on this page or by calling us at 800-GIGGS or by emailing to support@giggsandgoods.com.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Do you offer discounts for bulk purchases? <span class="icon">+</span></button>
+          <div class="faq-answer">
+            <p>For bulk purchase inquiries, please contact the store directly.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question"> What is the process for resetting a forgotten password? <span class="icon">+</span></button>
+          <div class="faq-answer">
+            <p>Please contact our customer service to reset your password. 800-GIGGS.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+      <!---THE ACTUAL THING ENDS-->
+
+  <!---DON'T CHANGE ANYTHING BELOW THIS-->
+
+  <button id="topBtn" aria-label="Back to top" title="Back to top">↑</button>
+
+  <script src="script.js"></script>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <h3>Giggs & Goods</h3>
+        <p>Your friendly neighborhood supermarket delivering fresh quality products every day.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p><strong>Email:</strong> <a href="mailto:support@giggsandgoods.com">support@giggsandgoods.com</a></p>
+        <p>Phone: 800-GIGGS</p>
+        <p>Address: 123 Market Street, Dubai, UAE</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook" class="social-link"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter" class="social-link"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram" class="social-link"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Giggs & Goods. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
